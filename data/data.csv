@@ -1,0 +1,6 @@
+data =  {
+    "Name" : ["abc","pqr","def","ghi","jkl"],
+    roll_no : [01,02,03,04,05],
+    marks : [86,89,98,45,56],
+    study_hour : [2,3,6,1,2]
+}
